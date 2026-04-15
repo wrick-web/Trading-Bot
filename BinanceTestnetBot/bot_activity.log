@@ -1,0 +1,6 @@
+2026-04-15 13:07:07,297 - INFO - --- New Session Started ---
+2026-04-15 13:08:24,827 - INFO - PRE-ORDER: BUY MARKET | Symbol: BTCUSDT | Qty: 0.01
+2026-04-15 13:08:25,272 - ERROR - Binance API Error: 401 - API-key format invalid.
+2026-04-15 13:21:40,744 - INFO - --- Trading Bot Session Started ---
+2026-04-15 13:22:05,264 - INFO - REQUEST: BUY MARKET BTCUSDT Qty:0.01
+2026-04-15 13:22:05,785 - INFO - RESPONSE: ID:5272640 Status:FILLED
